@@ -1,0 +1,17 @@
+[package]
+name = "openrsxl-native"
+version = "0.1.0-alpha.2"
+edition = "2021"
+description = "Experimental native Rust spreadsheet API inspired by openpyxl"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/ParallelCodigo/openrsxl-native"
+keywords = ["excel", "xlsx", "spreadsheet"]
+categories = ["encoding", "parser-implementations"]
+
+[dependencies]
+calamine = "=0.40.0"
+rust_xlsxwriter = { version = "=0.105.0", features = ["constant_memory"] }
+roxmltree = "0.20"
+zip = { version = "2.4.2", default-features = false, features = ["deflate"] }
+tempfile = "3"
